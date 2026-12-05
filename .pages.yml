@@ -1,0 +1,201 @@
+# Configuración del panel de edición (Pages CMS: https://app.pagescms.org)
+# Todo el contenido del sitio vive en content/site.json.
+
+media:
+  input: img
+  output: /img
+  extensions: [jpg, jpeg, webp, png]
+  rename: safe
+
+settings:
+  content:
+    merge: true
+  commit:
+    templates:
+      update: 'Actualizo {path} desde el panel'
+
+content:
+  - name: sitio
+    label: Mi portfolio
+    type: file
+    path: content/site.json
+    format: json
+    operations: false
+    fields:
+      # ---------- Proyectos ----------
+      - name: proyectos
+        label: Proyectos
+        description: Tus trabajos. Se muestran en este orden (podés arrastrarlos para reordenar). Si no hay ninguno, la sección se oculta sola.
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{index}. {titulo}'
+        fields:
+          - name: titulo
+            label: Título
+            type: string
+            required: true
+          - name: tipo
+            label: Tipo
+            description: Por ejemplo Reel, Institucional, Cortometraje, Redes.
+            type: string
+          - name: anio
+            label: Año
+            type: string
+          - name: link
+            label: Link del video
+            description: Pegá el link de YouTube o Vimeo (se abre dentro de la página). Cualquier otro link se abre en una pestaña nueva.
+            type: string
+          - name: miniatura
+            label: Miniatura (opcional)
+            description: Imagen horizontal, JPG o WebP de menos de 500 KB. Si no ponés ninguna, se usa un degradé de color.
+            type: image
+
+      # ---------- Sobre mí ----------
+      - name: sobreMi
+        label: Sobre mí
+        type: object
+        fields:
+          - name: foto
+            label: Tu foto
+            description: Vertical (proporción 4:5), JPG o WebP de menos de 500 KB. Si la dejás vacía, no se muestra.
+            type: image
+          - name: frase
+            label: Frase destacada
+            type: text
+          - name: texto
+            label: Presentación
+            description: Tu párrafo de presentación. Dejá una línea en blanco para separar párrafos.
+            type: text
+
+      # ---------- Planes ----------
+      - name: planes
+        label: Planes
+        description: Las tarjetas de precios. Los botones abren un email con el nombre del plan como asunto.
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{nombre} · {precio}'
+        fields:
+          - name: nombre
+            label: Nombre del plan
+            type: string
+            required: true
+          - name: etiqueta
+            label: Etiqueta chiquita de arriba
+            description: Por ejemplo "Para empezar".
+            type: string
+          - name: precio
+            label: Precio
+            description: Escribilo como querés que se vea, por ejemplo "$ 60.000" o "A consultar".
+            type: string
+          - name: unidad
+            label: Debajo del precio
+            description: Por ejemplo "por video".
+            type: string
+          - name: destacado
+            label: ¿Plan destacado? (tarjeta oscura)
+            type: boolean
+          - name: insignia
+            label: Cartelito del plan destacado
+            description: Por ejemplo "Más elegido". Solo se ve si el plan es destacado.
+            type: string
+          - name: incluye
+            label: Qué incluye
+            type: string
+            list: true
+          - name: textoBoton
+            label: Texto del botón
+            type: string
+      - name: planesNota
+        label: Nota debajo de los planes
+        type: text
+
+      # ---------- Proceso ----------
+      - name: proceso
+        label: Proceso (pasos)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{index}. {titulo}'
+        fields:
+          - name: titulo
+            label: Título del paso
+            type: string
+            required: true
+          - name: texto
+            label: Descripción
+            type: text
+
+      # ---------- Preguntas frecuentes ----------
+      - name: faq
+        label: Preguntas frecuentes
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{pregunta}'
+        fields:
+          - name: pregunta
+            label: Pregunta
+            type: string
+            required: true
+          - name: respuesta
+            label: Respuesta
+            type: text
+
+      # ---------- Contacto ----------
+      - name: contacto
+        label: Contacto
+        type: object
+        fields:
+          - name: email
+            label: Email
+            type: string
+          - name: instagram
+            label: Instagram
+            description: Tu usuario (por ejemplo @celeste.edita) o el link completo. Si lo dejás vacío, no se muestra.
+            type: string
+          - name: whatsapp
+            label: WhatsApp
+            description: Tu número con característica, sin 0 y sin 15. Por ejemplo 3855960361.
+            type: string
+
+      # ---------- Portada y textos generales ----------
+      - name: hero
+        label: Portada
+        type: object
+        fields:
+          - name: etiquetaIzquierda
+            label: Texto chiquito arriba a la izquierda
+            type: string
+          - name: etiquetaDerecha
+            label: Texto chiquito arriba a la derecha
+            type: string
+          - name: titular
+            label: Titular (primera línea)
+            type: string
+          - name: titularDestacado
+            label: Titular en color (segunda línea)
+            type: string
+          - name: subtitulo
+            label: Subtítulo
+            type: text
+      - name: servicios
+        label: Cinta de servicios
+        description: Las palabras que pasan en la cinta debajo de la portada.
+        type: string
+        list: true
+      - name: nombre
+        label: Nombre completo
+        type: string
+      - name: nombreCorto
+        label: Nombre del menú
+        type: string
+      - name: descripcionSEO
+        label: Descripción para Google
+        description: Una o dos oraciones sobre lo que hacés.
+        type: text

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Celeste Citatti · Editora de video</title>
+<meta name="description" content="Celeste Citatti, editora de video. Edición, corrección de color, motion graphics y diseño sonoro para marcas y proyectos creativos.">
+<meta name="author" content="Celeste Citatti">
+<meta name="theme-color" content="#f4f1ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0b0b" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:site_name" content="Celeste Citatti">
+<meta property="og:title" content="Celeste Citatti · Editora de video">
+<meta property="og:description" content="Edición, corrección de color, motion graphics y diseño sonoro para marcas y proyectos creativos.">
+<meta property="og:image" content="assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Celeste Citatti · Editora de video">
+<meta name="twitter:description" content="Edición, corrección de color, motion graphics y diseño sonoro para marcas y proyectos creativos.">
+<meta name="twitter:image" content="assets/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#f4f1ec; --ink:#141414; --muted:#77726a; --line:#d9d4cb; --accent:#e8431f; --soft:#ebe6de; --card:#faf8f5;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#0b0b0b; --ink:#f1ede6; --muted:#8d887f; --line:#262522; --accent:#ff6a45; --soft:#151412; --card:#121110;}
+}
+:root[data-theme="dark"]{--bg:#0b0b0b; --ink:#f1ede6; --muted:#8d887f; --line:#262522; --accent:#ff6a45; --soft:#151412; --card:#121110;}
+html{scroll-behavior:smooth;height:100%;scroll-padding-top:70px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-weight:300;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+a{color:inherit}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+
+/* nav fija */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+header.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:25;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav .in{max-width:1060px;margin:0 auto;padding:14px 22px;display:flex;justify-content:space-between;align-items:center}
+.nav .name{font-size:1.35rem;text-decoration:none}
+.nav nav a{text-decoration:none;margin-left:18px;font-size:.8rem;color:var(--muted);transition:color .2s}
+.nav nav a:hover{color:var(--accent)}
+.nav .cta{color:var(--bg)!important;background:var(--ink);padding:7px 14px;border-radius:99px}
+#prog{height:2px;background:var(--accent);width:0}
+@media(max-width:700px){.nav nav a:not(.cta){display:none}}
+
+/* hero */
+.hero{padding:26px 0 0}
+.stage{position:relative;min-height:min(74vh,640px);border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:30px 26px 62px;
+  background:radial-gradient(520px circle at var(--mx,72%) var(--my,25%),color-mix(in srgb,var(--accent) 60%,transparent),transparent 65%),
+  radial-gradient(60% 80% at 10% 100%,color-mix(in srgb,var(--ink) 16%,transparent),transparent 70%),var(--soft)}
+.stage::after{content:"";position:absolute;inset:0;opacity:.2;mix-blend-mode:overlay;pointer-events:none;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='160' height='160' filter='url(%23n)'/></svg>")}
+.corner{position:absolute;width:18px;height:18px;border:0 solid var(--ink);opacity:.75}
+.tl{top:14px;left:14px;border-width:1px 0 0 1px}.tr{top:14px;right:14px;border-width:1px 1px 0 0}
+.bl{bottom:14px;left:14px;border-width:0 0 1px 1px}.br{bottom:14px;right:14px;border-width:0 1px 1px 0}
+.topline{position:absolute;top:30px;left:38px;right:38px;display:flex;justify-content:space-between;color:var(--ink)}
+.hud{position:absolute;left:38px;right:38px;bottom:28px;display:flex;justify-content:space-between;color:var(--ink)}
+.rec{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--accent);margin-right:8px;animation:b 1.4s infinite}
+@keyframes b{50%{opacity:.15}}
+h1{font-size:clamp(3.1rem,11.5vw,8.6rem);line-height:.92;margin:0;letter-spacing:-.028em;position:relative;z-index:2}
+h1 .w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.06em}
+h1 .w span{display:inline-block;transform:translateY(110%);animation:up 1s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*.09s + .15s)}
+@keyframes up{to{transform:none}}
+h1 i{color:var(--accent)}
+.sub{position:relative;z-index:2;max-width:480px;margin:20px 0 0;font-size:1.02rem;color:var(--ink);opacity:.8}
+.herocta{display:flex;gap:12px;margin-top:22px;position:relative;z-index:2;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:500;font-size:.9rem;padding:13px 24px;border-radius:99px;background:var(--ink);color:var(--bg);transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px);background:var(--accent);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--bg)}
+
+/* cinta */
+.tape{border-block:1px solid var(--line);margin:34px 0 0;overflow:hidden;white-space:nowrap;padding:13px 0}
+.tape span{display:inline-block;animation:run 30s linear infinite}
+@keyframes run{to{transform:translateX(-50%)}}
+
+section{padding:96px 0 0}
+.label{display:flex;gap:14px;align-items:center;margin-bottom:30px}
+.label::after{content:"";flex:1;height:1px;background:var(--line)}
+h2{font-size:clamp(2.1rem,6vw,3.8rem);line-height:1;letter-spacing:-.02em;margin:0 0 34px;max-width:720px}
+h2 i{color:var(--accent)}
+
+/* sobre mí */
+.about{max-width:520px;margin:0 auto}
+.photo{position:relative;aspect-ratio:4/5;border:1px solid var(--line);background:radial-gradient(70% 60% at 70% 20%,color-mix(in srgb,var(--accent) 35%,transparent),transparent 70%),var(--soft);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.about .lead{font-size:clamp(1.7rem,5vw,2.4rem);line-height:1.15;margin:26px 0 14px}
+.about p{color:var(--muted);margin:0 0 12px}
+
+/* proyectos */
+.row{display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:baseline;padding:22px 0;border-top:1px solid var(--line);text-decoration:none}
+.row:last-of-type{border-bottom:1px solid var(--line)}
+.row h3{margin:0;font-size:clamp(1.7rem,5.5vw,3rem);line-height:1.05;transition:transform .3s,color .2s}
+.row .arrow{color:var(--accent);opacity:0;transition:.3s;display:inline-block;transform:translateX(-8px)}
+.row .meta{text-align:right}
+.row:hover h3{transform:translateX(10px);font-style:italic;color:var(--accent)}
+.row:hover .arrow{opacity:1;transform:none}
+.thumb{display:none;grid-column:2/4;aspect-ratio:21/9;border:1px solid var(--line)}
+.t1{background:linear-gradient(120deg,#e8431f,#f2b66d)}.t2{background:linear-gradient(120deg,#2a2a40,#e8431f)}
+.t3{background:linear-gradient(120deg,#d9d4cb,#77726a)}.t4{background:linear-gradient(120deg,#f2b66d,#2a2a40)}
+@media(max-width:640px){.thumb{display:block}.row{grid-template-columns:30px 1fr}.row .meta{grid-column:2;text-align:left}.row .arrow{display:none}}
+#float{position:fixed;left:0;top:0;width:270px;aspect-ratio:16/10;pointer-events:none;z-index:5;opacity:0;transform:scale(.92);transition:opacity .2s,transform .2s;border:1px solid var(--line)}
+#float.on{opacity:1;transform:scale(1)}
+@media(max-width:900px),(hover:none){#float{display:none}}
+
+/* planes */
+.plans{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));align-items:stretch}
+.plan{position:relative;background:var(--card);border:1px solid var(--line);padding:30px 26px;display:flex;flex-direction:column;transition:transform .25s,border-color .25s,box-shadow .25s;transform-style:preserve-3d}
+.plan:hover{border-color:var(--accent);box-shadow:0 20px 50px -24px color-mix(in srgb,var(--accent) 70%,transparent)}
+.plan.pop{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+.plan.pop .mono,.plan.pop li{color:color-mix(in srgb,var(--bg) 70%,transparent)}
+.plan.pop li::before{color:var(--accent)}
+.badge{position:absolute;top:-11px;left:24px;background:var(--accent);color:#fff;font-size:.68rem;padding:3px 12px;border-radius:99px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
+.plan h3{font-size:2.2rem;margin:6px 0 2px;line-height:1}
+.price{font-size:2.6rem;margin:16px 0 4px;letter-spacing:-.02em}
+.plan ul{list-style:none;padding:0;margin:20px 0 28px;flex:1}
+.plan li{padding:9px 0;border-top:1px solid color-mix(in srgb,currentColor 14%,transparent);font-size:.92rem;display:flex;gap:10px;color:var(--muted)}
+.plan li::before{content:"✓";color:var(--accent);font-weight:600}
+.plan .btn{text-align:center}
+.plan.pop .btn{background:var(--bg);color:var(--ink)}
+.plan.pop .btn:hover{background:var(--accent);color:#fff}
+.note{margin-top:22px;color:var(--muted);font-size:.9rem}
+
+/* proceso */
+.steps{position:relative;margin-left:8px;padding-left:34px;border-left:1px solid var(--line)}
+.steps::before{content:"";position:absolute;left:-1px;top:0;width:1px;height:var(--fill,0%);background:var(--accent)}
+.step{position:relative;padding:0 0 38px}
+.step::before{content:"";position:absolute;left:-39px;top:9px;width:9px;height:9px;border-radius:50%;background:var(--bg);border:1px solid var(--accent)}
+.step h4{margin:2px 0 6px;font-size:1.9rem;line-height:1.1}
+.step p{margin:0;color:var(--muted);max-width:560px}
+
+/* faq */
+details{border-top:1px solid var(--line);padding:20px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-size:1.6rem;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--accent);transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:12px 0 0;color:var(--muted);max-width:640px}
+
+/* contacto */
+.contact{padding:110px 0 30px}
+.big{display:block;font-size:clamp(2.8rem,12vw,8rem);line-height:.95;letter-spacing:-.03em;text-decoration:none;transition:color .2s}
+.big:hover{color:var(--accent)}
+.links{display:flex;flex-wrap:wrap;gap:22px;margin-top:28px}
+.links a{font-size:.92rem;text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px;transition:.2s}
+.links a:hover{color:var(--accent);border-color:var(--accent)}
+footer{display:flex;justify-content:space-between;padding:26px 0 34px;margin-top:70px;border-top:1px solid var(--line)}
+
+.rv{opacity:0;transform:translateY(22px);transition:opacity .9s,transform .9s}
+.rv.show{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){h1 .w span{animation:none;transform:none}.rv{opacity:1;transform:none}.tape span{animation:none}}
+
+/* agregados: contenido editable y visor de video */
+[hidden]{display:none!important}
+.row[href]{cursor:pointer}
+.thumb,#float{background-size:cover;background-position:center}
+.modal{position:fixed;inset:0;z-index:40;display:flex;align-items:center;justify-content:center;padding:60px 22px 22px;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.modal .box{position:relative;width:min(1000px,100%);aspect-ratio:16/9;border:1px solid var(--line);background:#000}
+.modal.v .box{width:auto;height:min(78vh,100%);max-width:100%;aspect-ratio:9/16}
+.modal iframe{width:100%;height:100%;border:0;display:block}
+.modal .x{position:absolute;top:-36px;right:0;background:none;border:0;padding:6px 0;cursor:pointer;color:var(--ink)}
+.modal .x:hover{color:var(--accent)}
+</style>
+</head>
+<body>
+<header class="nav"><div class="in">
+  <a class="name serif" href="#top" id="navName">Celeste</a>
+  <nav><a href="#trabajo">Trabajo</a><a href="#planes">Planes</a><a href="#proceso">Proceso</a><a href="#faq">FAQ</a><a class="cta" href="#contacto">Contacto</a></nav>
+</div><div id="prog"></div></header>
+
+<div class="wrap">
+  <div class="hero" id="top">
+    <div class="stage" id="stage">
+      <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+      <div class="topline mono" style="color:var(--ink)"><span id="heroIzq"></span><span id="heroDer"></span></div>
+      <h1 class="serif" id="heroTitle"></h1>
+      <p class="sub" id="heroSub"></p>
+      <div class="herocta"><a class="btn" href="#planes" id="ctaPlanes">Ver planes</a><a class="btn ghost" href="#trabajo" id="ctaTrabajo">Ver trabajo</a></div>
+      <div class="hud mono" style="color:var(--ink)"><span><i class="rec"></i>REC</span><span id="tc">00:00:00:00</span><span>2.39 : 1</span></div>
+    </div>
+  </div>
+  <div class="tape mono" id="tape"><span></span></div>
+
+  <section id="yo" class="rv">
+    <div class="label mono"><span>00</span><span>Sobre mí</span></div>
+    <div class="about">
+      <div class="photo" id="photo" hidden><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i></div>
+      <p class="lead serif" id="aboutLead"></p>
+      <div id="aboutText"></div>
+    </div>
+  </section>
+
+  <section id="trabajo" class="rv" hidden>
+    <div class="label mono"><span>01</span><span>Trabajo seleccionado</span></div>
+    <div id="rows" style="display:contents"></div>
+  </section>
+  <div id="float"></div>
+
+  <section id="planes" class="rv">
+    <div class="label mono"><span>02</span><span>Planes</span></div>
+    <h2 class="serif">Elegí el plan que <i>se ajusta</i> a tu proyecto.</h2>
+    <div class="plans" id="plans"></div>
+    <p class="note" id="planesNota"></p>
+  </section>
+
+  <section id="proceso" class="rv">
+    <div class="label mono"><span>03</span><span>Proceso</span></div>
+    <h2 class="serif">Así trabajamos, <i>paso a paso.</i></h2>
+    <div class="steps" id="steps"></div>
+  </section>
+
+  <section id="faq" class="rv">
+    <div class="label mono"><span>04</span><span>Preguntas frecuentes</span></div>
+    <h2 class="serif">Todo lo que querés <i>saber.</i></h2>
+    <div id="faqList" style="display:contents"></div>
+  </section>
+
+  <section id="contacto" class="contact rv">
+    <div class="label mono"><span>05</span><span>Contacto</span></div>
+    <a class="big serif" id="bigMail">Hagamos algo <i>juntos →</i></a>
+    <div class="links" id="links"></div>
+    <footer class="mono"><span id="copy"></span><span>Fin</span></footer>
+  </section>
+</div>
+
+<div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-label="Video">
+  <div class="box"><button class="x mono" id="modalClose" type="button">Cerrar ✕</button><iframe id="modalFrame" title="Video" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></div>
+</div>
+
+<script src="app.js" defer></script>
+</body>
+</html>

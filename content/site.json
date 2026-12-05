@@ -1,0 +1,97 @@
+{
+  "nombre": "Celeste Citatti",
+  "nombreCorto": "Celeste",
+  "descripcionSEO": "Celeste Citatti, editora de video. Edición, corrección de color, motion graphics y diseño sonoro para marcas y proyectos creativos.",
+  "hero": {
+    "etiquetaIzquierda": "Portfolio 2026",
+    "etiquetaDerecha": "Disponible para proyectos",
+    "titular": "Celeste,",
+    "titularDestacado": "editora de video.",
+    "subtitulo": "Le doy forma al tiempo: historias para marcas y proyectos creativos, cortadas con ritmo, color y sentido."
+  },
+  "servicios": [
+    "Edición",
+    "Corrección de color",
+    "Motion graphics",
+    "Diseño sonoro",
+    "Reels",
+    "Institucionales",
+    "Cortometrajes"
+  ],
+  "sobreMi": {
+    "foto": "",
+    "frase": "Busco la historia escondida en el material y la cuento sin ruido.",
+    "texto": ""
+  },
+  "proyectos": [],
+  "planes": [
+    {
+      "nombre": "Esencial",
+      "etiqueta": "Para empezar",
+      "precio": "$ 60.000",
+      "unidad": "por video",
+      "destacado": false,
+      "insignia": "",
+      "incluye": [
+        "Video de hasta 1 minuto",
+        "Corte, ritmo y música",
+        "Textos y subtítulos básicos",
+        "1 ronda de cambios",
+        "Entrega en 3 a 5 días"
+      ],
+      "textoBoton": "Elegir Esencial"
+    },
+    {
+      "nombre": "Profesional",
+      "etiqueta": "Para crecer",
+      "precio": "$ 150.000",
+      "unidad": "por video",
+      "destacado": true,
+      "insignia": "Más elegido",
+      "incluye": [
+        "Video de hasta 3 minutos",
+        "Corrección de color",
+        "Motion graphics y títulos",
+        "Diseño sonoro y mezcla",
+        "2 rondas de cambios",
+        "Entrega en 5 a 7 días"
+      ],
+      "textoBoton": "Elegir Profesional"
+    },
+    {
+      "nombre": "Premium",
+      "etiqueta": "A medida",
+      "precio": "A consultar",
+      "unidad": "proyecto completo",
+      "destacado": false,
+      "insignia": "",
+      "incluye": [
+        "Cortometrajes, institucionales y campañas",
+        "Dirección de edición y color",
+        "Versiones para cada red",
+        "Cambios ilimitados dentro del alcance",
+        "Prioridad en la agenda"
+      ],
+      "textoBoton": "Pedir presupuesto"
+    }
+  ],
+  "planesNota": "¿Necesitás algo distinto? Escribime y armamos un plan a tu medida.",
+  "proceso": [
+    { "titulo": "Hablamos", "texto": "Me contás la idea, el público y dónde se va a ver el video. Te respondo con una propuesta clara." },
+    { "titulo": "Me enviás el material", "texto": "Por Drive o WeTransfer. Si tenés referencias o música en mente, mejor." },
+    { "titulo": "Edito", "texto": "Armo el primer corte con ritmo, color y sonido, y te lo muestro para ajustar juntos." },
+    { "titulo": "Entrega final", "texto": "Recibís el video en el formato justo para cada plataforma, listo para publicar." }
+  ],
+  "faq": [
+    { "pregunta": "¿Cuánto tarda mi video?", "respuesta": "Depende del plan y de la duración: entre 3 y 7 días en general. Si tenés una fecha límite, avisame y lo organizamos." },
+    { "pregunta": "¿Qué necesito enviarte?", "respuesta": "El material grabado, el logo si es para una marca y, si tenés, referencias de estilo o música. Si te falta algo, te guío." },
+    { "pregunta": "¿Puedo pedir cambios?", "respuesta": "Sí. Cada plan incluye rondas de cambios para dejar el video exactamente como lo imaginás." },
+    { "pregunta": "¿Cómo se paga?", "respuesta": "Coordinamos por mensaje. Habitualmente una seña para arrancar y el resto al entregar." },
+    { "pregunta": "¿En qué formatos entregás?", "respuesta": "En el formato que necesites: vertical para reels y stories, horizontal para YouTube o web, y versiones para cada red." }
+  ],
+  "contacto": {
+    "email": "celecitatti0@gmail.com",
+    "instagram": "",
+    "whatsapp": "3855960361"
+  }
+}
