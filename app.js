@@ -154,11 +154,13 @@
       var ul = el('ul');
       list(p.incluye).map(txt).filter(Boolean).forEach(function (li) { ul.appendChild(el('li', null, li)); });
       d.appendChild(ul);
-      if (email) {
-        var b = el('a', p.destacado ? 'btn' : 'btn ghost', txt(p.textoBoton) || 'Elegir ' + nom);
-        b.href = mailto(email, 'Plan ' + nom);
-        d.appendChild(b);
-      }
+      var b = el('a', p.destacado ? 'btn' : 'btn ghost', txt(p.textoBoton) || 'Elegir ' + nom);
+      var wap = waLink(ct.whatsapp);
+      if (wap) {
+        b.href = wap + '?text=' + encodeURIComponent('Hola ' + (corto || '') + ', me interesa el plan ' + nom + '.');
+        b.target = '_blank'; b.rel = 'noopener';
+      } else b.href = '#contacto';
+      d.appendChild(b);
       plans.appendChild(d);
     });
     $('planes').hidden = !np;

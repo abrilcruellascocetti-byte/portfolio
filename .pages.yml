@@ -72,7 +72,7 @@ content:
       # ---------- Planes ----------
       - name: planes
         label: Planes
-        description: Las tarjetas de precios. Los botones abren un email con el nombre del plan como asunto.
+        description: Las tarjetas de precios. Los botones abren WhatsApp con un mensaje que dice qué plan eligió el cliente.
         type: object
         list:
           collapsible:
