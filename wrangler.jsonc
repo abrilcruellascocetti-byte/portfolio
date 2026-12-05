@@ -1,6 +1,6 @@
 // Configuración de publicación en Cloudflare (sitio estático, sin compilación)
 {
-  "name": "celestecitatti",
+  "name": "portfolio",
   "compatibility_date": "2026-11-01",
   "assets": {
     "directory": "."
